@@ -1,5 +1,7 @@
 # CLAUDE.md — Firmware
 
+> This firmware will move to [Firmware_Unified](https://github.com/OpenDisplay/Firmware_Unified) soon; for now it is still the current firmware for its boards.
+
 Guidance for Claude Code when working in the **OpenDisplay `Firmware`** repo
 (nRF52840 + ESP32-S3/C6/C3 BLE e-paper tags). This is one repo inside the
 larger OpenDisplay multi-repo workspace; the workspace-level `../CLAUDE.md`

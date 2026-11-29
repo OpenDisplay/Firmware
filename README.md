@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This firmware will move to the universal firmware, [Firmware_Unified](https://github.com/OpenDisplay/Firmware_Unified), soon.**
+>
+> For now this is still the current firmware for its nRF52840 and ESP32 boards.
+> Firmware_Unified 3.x already has ESP32 and nRF52840 targets; see its [releases](https://github.com/OpenDisplay/Firmware_Unified/releases) and
+> [Upgrading to 3.0](https://github.com/OpenDisplay/Firmware_Unified/blob/main/docs/UPGRADING.md).
+
 # Open Display Firmware for NRF52840 and ESP32
 
 Firmware and tools for BLE (Bluetooth Low Energy) based Open Display tags.
